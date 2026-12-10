@@ -29,4 +29,5 @@ This repository powers the public portfolio website:
 The portfolio narratives are based on career information supplied for profile development. Metrics refer to separate roles or initiatives. They should be validated against employment records before external use. P&L Management is presented as a capability area; annual business responsibility is not represented as full P&L ownership. Commercial-lens descriptions explain the relevance of the experience and do not add unverified project actions or results.
 
 ## Connect
-[LinkedIn — Ankit K Sahil](https://www.linkedin.com/in/ankitkumarsahil/)
+[LinkedIn — Ankit K Sahil](https://www.linkedin.com/in/ankitkumarsahil/)  
+[Email — pointthepulse@gmail.com](mailto:pointthepulse@gmail.com)
